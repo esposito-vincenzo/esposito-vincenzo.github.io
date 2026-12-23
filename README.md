@@ -176,7 +176,7 @@ Il sito è pubblicato con **GitHub Pages** dal branch `main`, senza passaggi di 
 | Sorgente | Branch `main`, cartella `/docs` |
 | Dominio | `esposito-vincenzo.it` (file `docs/CNAME`) |
 | HTTPS | Forzato, con certificato Let's Encrypt gestito da GitHub |
-| DNS | Record A e AAAA verso GitHub Pages, `www` in CNAME verso `vincenzo-esposit0.github.io` |
+| DNS | Record A e AAAA verso GitHub Pages, `www` in CNAME verso `esposito-vincenzo.github.io` |
 
 Viene pubblicata solo la cartella `docs/`: file dati, script, immagini originali e README restano nel repository ma non finiscono sul sito. Il file `docs/.nojekyll` disattiva l'elaborazione Jekyll, quindi i file vengono serviti così come sono.
 
