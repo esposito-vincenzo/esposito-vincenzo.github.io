@@ -7,7 +7,7 @@
       "posizione": "evidenza",
       "stato": "v1.0.0, in pausa",
       "link": "https://app.dryflash.workers.dev/",
-      "codice": "https://github.com/vincenzo-esposit0/dryflash-FZ",
+      "codice": "https://github.com/esposito-vincenzo/dryflash-FZ",
       "descrizione": {
         "it": "Emulatore open source dello STM32WB55 in Rust e WebAssembly: avvia i firmware reali del Flipper Zero direttamente nel browser e ne rileva crash, fault e blocchi prima del flash sul dispositivo.",
         "en": "Open-source STM32WB55 emulator in Rust and WebAssembly: it boots real Flipper Zero firmware right in the browser and catches crashes, faults and hangs before you flash the device."
@@ -29,7 +29,7 @@
       "nome": "NewLang Compiler",
       "posizione": "card",
       "stato": "completato",
-      "link": "https://github.com/vincenzo-esposit0/NewLang_Compiler",
+      "link": "https://github.com/esposito-vincenzo/NewLang_Compiler",
       "pulsante": "repo",
       "etichetta": {
         "it": "Compilatori · Java",
@@ -50,7 +50,7 @@
       "nome": "Web Machine (N7)",
       "posizione": "card",
       "stato": "completato",
-      "link": "https://github.com/vincenzo-esposit0/Web_Machine_N7",
+      "link": "https://github.com/esposito-vincenzo/Web_Machine_N7",
       "pulsante": "repo",
       "etichetta": {
         "it": "Penetration Testing · Kali Linux"
@@ -70,7 +70,7 @@
       "nome": "SmartCargo",
       "posizione": "card",
       "stato": "completato",
-      "link": "https://github.com/vincenzo-esposit0/C07_SmartCargo",
+      "link": "https://github.com/esposito-vincenzo/C07_SmartCargo",
       "pulsante": "repo",
       "etichetta": {
         "it": "Project Management · Python",
@@ -112,7 +112,7 @@
       "nome": "Avatar Market",
       "posizione": "card",
       "stato": "completato",
-      "link": "https://github.com/vincenzo-esposit0/AvatarMarket",
+      "link": "https://github.com/esposito-vincenzo/AvatarMarket",
       "pulsante": "repo",
       "etichetta": {
         "it": "DApp · Solidity · Web3.js"

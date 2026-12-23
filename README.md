@@ -62,8 +62,8 @@ Una sola pagina, organizzata in sezioni:
 Non serve installare nulla: basta un qualsiasi server statico.
 
 ```bash
-git clone https://github.com/vincenzo-esposit0/vincenzo-esposit0.github.io.git
-cd vincenzo-esposit0.github.io
+git clone https://github.com/esposito-vincenzo/esposito-vincenzo.github.io.git
+cd esposito-vincenzo.github.io
 python3 -m http.server 8123 --directory docs
 ```
 
@@ -72,7 +72,7 @@ Il sito è disponibile su **http://localhost:8123/**.
 ## Struttura del progetto
 
 ```
-vincenzo-esposit0.github.io/
+esposito-vincenzo.github.io/
 ├── docs/                       # Il sito pubblicato: GitHub Pages serve solo questa cartella
 │   ├── index.html              # Contenuti della pagina (testi in italiano)
 │   ├── 404.html                # Pagina "non trovata" e rinvio dei vecchi indirizzi
