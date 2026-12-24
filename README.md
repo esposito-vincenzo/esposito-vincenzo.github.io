@@ -124,7 +124,7 @@ le scrive in `docs/index.html` tra i commenti `<!-- schede:progetti inizio -->` 
 
 - **Aggiungere o modificare un progetto**: modificare il file dati, poi lanciare lo script e `scripts/aggiorna-versioni.py`. L'ordine delle voci nel file è l'ordine delle card.
 - **Progetti in evidenza** (`"posizione": "evidenza"`, oggi dryflash e Flipper Zero Firmware Hub): hanno una scena fatta su misura in `docs/index.html`, che lo script non riscrive. Lo script controlla però che i loro link e la descrizione italiana coincidano con il file dati, e lo segnala se non è così.
-- **Campi**: `pulsante` è `repo`, `sito` o `documento`; `etichetta.en` si può omettere se è uguale all'italiano; `logo.sfondo` è la classe CSS del riquadro (`media-…` in `docs/assets/css/styles.css`) e `logo.margine` aggiunge spazio intorno al logo. Per i lavori, `colori` sono i due toni del pannello e `logo.stile` può essere `pieno` o `zoom`. `stato` non compare sul sito: serve come promemoria.
+- **Campi**: `pulsante` è `repo`, `sito` o `documento`; `etichetta.en` si può omettere se è uguale all'italiano; `logo.sfondo` è la classe CSS del riquadro (`media-…` in `docs/assets/css/styles.css`) e `logo.margine` aggiunge spazio intorno al logo. Per i lavori, `tipo` è il testo del badge (Vetrina, Landing page, …), `colori` sono i due toni del pannello e `logo.stile` può essere `pieno` o `zoom`. `stato` non compare sul sito: serve come promemoria.
 - **Controllo**: `python3 scripts/genera-schede.py --check` non modifica nulla ed esce con un errore se `docs/index.html` non corrisponde ai file dati.
 
 ### Aggiornamento automatico

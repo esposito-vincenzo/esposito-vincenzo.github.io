@@ -83,7 +83,7 @@ def card_progetto(p):
 
 
 def card_lavoro(w):
-    need(w, 'id', 'nome', 'link', 'descrizione', 'colori', 'logo')
+    need(w, 'id', 'nome', 'tipo', 'link', 'descrizione', 'colori', 'logo')
     a, b = w['colori']
     logo = w['logo']
     if logo.get('stile') not in LOGO_STYLES:
@@ -91,6 +91,7 @@ def card_lavoro(w):
     return f'''<a class="client reveal" href="{attr(w['link'])}" target="_blank" rel="noopener" style="--brand-a: {attr(a)}; --brand-b: {attr(b)};">
   <div class="client-brand"><span class="client-logo{LOGO_STYLES[logo.get('stile')]}"><img src="{attr(logo['file'])}?v=" alt="{attr(logo['alt'])}" loading="lazy"></span></div>
   <div class="client-body">
+    {bilingual('span', w['tipo'], 'client-type')}
     <h3>{text(w['nome'])}</h3>
     {bilingual('p', w['descrizione'])}
     <span class="link-arrow" data-i18n="w.site">Visita il sito</span>

@@ -2,13 +2,40 @@
   "_info": "Unica fonte per la sezione Lavori del sito. Dopo una modifica: python3 scripts/genera-schede.py (lo fa anche l'azione di GitHub a ogni push). 'colori' sono i due toni del pannello del marchio; 'logo.stile' può essere 'pieno' (logo a tutta card, senza riquadro bianco) o 'zoom' (logo ingrandito).",
   "lavori": [
     {
+      "id": "terra-mala",
+      "nome": "Terra Mala",
+      "stato": "anteprima: dopo la migrazione il link diventa https://terramalaevo.it/",
+      "link": "https://esposito-vincenzo.it/TerraMala-Restyling/",
+      "tipo": {
+        "it": "Vetrina",
+        "en": "Showcase"
+      },
+      "descrizione": {
+        "it": "L'olio di una famiglia calabrese, raccontato con un video a tutto schermo e le foto dell'uliveto.",
+        "en": "A Calabrian family's olive oil, told through full-screen video and photos of the grove."
+      },
+      "colori": [
+        "#a9a56c",
+        "#48502c"
+      ],
+      "logo": {
+        "file": "assets/logos/terramala.webp",
+        "alt": "Logo Terra Mala",
+        "stile": "pieno"
+      }
+    },
+    {
       "id": "tapreview",
       "nome": "TapReview",
       "stato": "online",
       "link": "https://tapreview-it.pages.dev/",
+      "tipo": {
+        "it": "Landing page",
+        "en": "Landing page"
+      },
       "descrizione": {
-        "it": "Landing page per la vendita di prodotti NFC dedicati alle recensioni Google.",
-        "en": "Landing page for selling NFC products for Google reviews."
+        "it": "Un tocco con il telefono e la recensione è su Google. La landing page che lo spiega e lo vende.",
+        "en": "One tap of the phone and the review is on Google. The landing page that explains it and sells it."
       },
       "colori": [
         "#3a3a44",
@@ -25,9 +52,13 @@
       "nome": "Thermex Italia",
       "stato": "online",
       "link": "https://www.thermexitalia.it/",
+      "tipo": {
+        "it": "Aziendale",
+        "en": "Corporate"
+      },
       "descrizione": {
-        "it": "Sito web aziendale.",
-        "en": "Corporate website."
+        "it": "Oltre 70 anni di scaldabagni in un solo sito: prodotti, catalogo e assistenza a portata di clic.",
+        "en": "Over 70 years of water heaters in one website: products, catalogue and support a click away."
       },
       "colori": [
         "#ff5a5f",
@@ -43,9 +74,13 @@
       "nome": "Node of Cosmonauts",
       "stato": "online",
       "link": "https://nodeofcosmonauts.pages.dev/",
+      "tipo": {
+        "it": "Web3",
+        "en": "Web3"
+      },
       "descrizione": {
-        "it": "Sito web del validator nell'ecosistema Cosmos di cui sono co-fondatore.",
-        "en": "Website for the Cosmos validator I co-founded."
+        "it": "Lo staking su Cosmos, pilotato da astronauti. Il sito del validator di cui sono co-fondatore.",
+        "en": "Staking on Cosmos, piloted by astronauts. The website of the validator I co-founded."
       },
       "colori": [
         "#3b4fd8",
@@ -61,9 +96,13 @@
       "nome": "Il mondo di Cate",
       "stato": "online",
       "link": "https://ilmondodicate-it.pages.dev/",
+      "tipo": {
+        "it": "Vetrina",
+        "en": "Showcase"
+      },
       "descrizione": {
-        "it": "Sito vetrina per una wedding & event planner.",
-        "en": "Showcase website for a wedding & event planner."
+        "it": "Matrimoni ed eventi curati in ogni dettaglio, in un sito elegante come le feste che racconta.",
+        "en": "Weddings and events cared for in every detail, on a website as elegant as the parties it shows."
       },
       "colori": [
         "#c3d8bc",

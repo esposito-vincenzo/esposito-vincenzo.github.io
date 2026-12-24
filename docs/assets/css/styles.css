@@ -578,9 +578,22 @@ p { margin: 0; }
 .client-logo-zoom img { transform: scale(1.22); }
 .client:hover .client-logo { transform: translateY(-4px) rotate(-6deg) scale(1.05); }
 .client-body { display: flex; flex-direction: column; gap: 10px; padding: 30px 32px; }
+/* Badge con il tipo di sito: il punto prende il colore del marchio */
+.client-type {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 7px;
+  padding: 4px 11px 4px 9px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--glass-bg); color: var(--text-2); font-size: 12px; font-weight: 600; line-height: 1.4; white-space: nowrap;
+}
+.client-type::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(150deg, var(--brand-a), var(--brand-b)); }
+:root[data-theme="dark"] .client-type::before { box-shadow: 0 0 0 1.5px rgba(255,255,255,.55); }
 .client h3 { font-size: 24px; line-height: 1.2; letter-spacing: -0.02em; }
 .client-body p { color: var(--text-2); flex: 1; line-height: 1.5; }
 .client-body .link-arrow { align-self: flex-start; }
+/* Card "Il prossimo progetto": riempie l'ultimo posto solo quando i lavori sono dispari */
+.client-next { --brand-a: #7fb2ff; --brand-b: #7a5cf0; }
+.client-next .client-logo { padding: 0; color: #4a63e8; }
+.client-next .client-logo svg { width: 42%; height: 42%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.clients > .client-next:nth-child(odd) { display: none; }
 
 @media (max-width: 1060px) {
   .client { grid-template-columns: 136px minmax(0, 1fr); }
